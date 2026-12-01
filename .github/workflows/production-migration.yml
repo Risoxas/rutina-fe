@@ -5,6 +5,8 @@ on:
     branches:
       - main
       - develop
+    paths:
+      - "prisma/migrations/**"
   workflow_dispatch:
     inputs:
       environment:

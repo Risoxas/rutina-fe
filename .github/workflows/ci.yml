@@ -8,8 +8,10 @@ on:
 
 jobs:
   quality:
-    name: Typecheck & Lint
+    name: Typecheck, Lint & Test
     runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/rutina
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
